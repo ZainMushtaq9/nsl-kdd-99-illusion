@@ -1,0 +1,8 @@
+Model,TN,FP,FN,TP
+Logistic Regression,8987,724,4795,8038
+Naive Bayes,9648,63,10932,1901
+Decision Tree,9393,318,3988,8845
+Random Forest,9452,259,4757,8076
+AdaBoost,9409,302,4522,8311
+Gradient Boosting,9456,255,4500,8333
+XGBoost,9434,277,4184,8649

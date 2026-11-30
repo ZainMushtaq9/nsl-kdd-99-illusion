@@ -1,0 +1,5 @@
+Evaluation,Accuracy
+Naive: RF on internal train split (easy mode),0.9987828111769687
+Honest: RF on KDDTest+ (unseen attacks included),0.7775017743080199
+Honest: RF on unseen-attack rows only,0.29973333333333335
+Honest: best model (Decision Tree) on KDDTest+,0.8089957416607523

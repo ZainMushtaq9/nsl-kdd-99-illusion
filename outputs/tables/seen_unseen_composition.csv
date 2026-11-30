@@ -1,0 +1,4 @@
+test_group,count,pct
+normal (seen),9711,43.07576295244854
+"attack, type seen in train",9083,40.29009936124911
+"attack, UNSEEN type (zero-day)",3750,16.634137686302342
