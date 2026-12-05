@@ -93,7 +93,7 @@ Best model by test accuracy: **HistGradientBoosting (0.8003)**. Best model by te
 ### Classification report — XGBoost (best by ROC-AUC), KDDTest+ (n = 22,544)
 
 | Class | Precision | Recall | F1-score | Support |
-|---|---|---|---|
+|---|---|---|---|---|
 | normal | 0.6827 | 0.9716 | 0.8019 | 9,711 |
 | attack | 0.9684 | 0.6582 | 0.7837 | 12,833 |
 | **Accuracy** | | | **0.7932** | **22,544** |
